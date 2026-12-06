@@ -1,1 +1,2 @@
-
+- [**llmeter**](https://github.com/bengHak/llmeter) — I built a terminal tool to see where coding agents spend time, from the first token to tool execution, across Grok Build and other agents.
+- [**DeadlineDemon**](https://github.com/bengHak/DeadlineDemon) — I built a hook that gives Grok, Codex, and Claude Code sessions a deadline and nudges them to wrap up on time.
